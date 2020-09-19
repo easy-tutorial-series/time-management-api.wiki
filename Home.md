@@ -35,3 +35,16 @@ Pass it in HTTP Header `Authorization: $token`
 Usage: return user id
 
 > Need token
+
+### POST `/card`
+
+Usage: create a new card
+
+```json
+{
+  "cardContent": "practice everyday",
+  "cardType": 0
+}
+```
+
+> Need Token
